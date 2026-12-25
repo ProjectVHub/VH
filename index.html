@@ -1,11 +1,262 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Server Hub</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <div class="header-label">HOME / NAV</div>
+
+        <nav class="nav-bar" aria-label="Primary navigation">
+          <button class="nav-btn active" onclick="openPage('main', this)">Main</button>
+          <button class="nav-btn" onclick="openPage('servers', this)">Drives</button>
+          <button class="nav-btn" onclick="openPage('creators', this)">Creators</button>
+          <button class="nav-btn" onclick="openPage('rules', this)">About</button>
+        </nav>
+      </div>
+    </div>
+
+    <div class="header-strip" aria-hidden="true">
+      <span class="strip-seg seg-1"></span>
+      <span class="strip-seg seg-2"></span>
+      <span class="strip-seg seg-3"></span>
+      <span class="strip-seg seg-4"></span>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="main" class="page page-full active">
+
+      <div class="info-section bg-slot-1">
+        <div class="section-inner">
+
+          <div class="brand">
+            <img id="site-logo" src="logo.png" alt="Logo" width="294" class="brand-logo">
+            <p class="brand-text">An Open Source project for all things vore.</p>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <h2>// MAIN</h2>
+              <span class="tag">ANNOUNCEMENTS</span>
+            </div>
+            <p>This project is currently under construction, bugs are to be expected</p>
+          </div>
+
+          <div class="info-grid">
+            <div class="panel">
+              <h3>STATUS KEY</h3>
+              <ul class="status-legend">
+                <li><span class="status-dot legend-online"></span> <strong>ONLINE</strong> — Open &amp; joinable</li>
+                <li><span class="status-dot legend-maint"></span> <strong>MAINT</strong> — Under maintenance</li>
+                <li><span class="status-dot legend-unconst"></span> <strong>UN-CONST</strong> — Under construction</li>
+                <li><span class="status-dot legend-offline"></span> <strong>OFFLINE</strong> — Currently down</li>
+              </ul>
+            </div>
+
+            <div class="panel">
+              <h3>QUICK NOTES</h3>
+              <p>This project is Open source. And as such, free for all. Enjoy ;)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-spacer dash-1" aria-hidden="true"></div>
+
+      <div class="info-section bg-slot-2">
+        <div class="section-inner">
+          <div class="panel">
+            <div class="panel-header">
+              <h2>// WHAT'S NEW</h2>
+              <span class="tag">UPDATES</span>
+            </div>
+            <p>Use this second section for patch notes, community highlights, screenshots, or featured servers.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-spacer dash-2 reverse" aria-hidden="true"></div>
+
+      <div class="info-section bg-slot-3">
+        <div class="section-inner">
+          <div class="panel">
+            <div class="panel-header">
+              <h2>// COMMUNITY &amp; LINKS</h2>
+              <span class="tag">CONNECT</span>
+            </div>
+            <p>Drop your Discord invite, socials, roadmap, or extra lore here.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-spacer dash-3" aria-hidden="true"></div>
+
+      <div class="info-section bg-slot-4">
+        <div class="section-inner">
+          <div class="panel">
+            <div class="panel-header">
+              <h2>// EVENTS</h2>
+              <span class="tag">SCHEDULE</span>
+            </div>
+            <p>Highlight upcoming tournaments, game nights, or seasonal events here.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-spacer dash-4 reverse" aria-hidden="true"></div>
+
+      <div class="info-section bg-slot-5">
+        <div class="section-inner">
+          <div class="panel">
+            <div class="panel-header">
+              <h2>// GALLERY</h2>
+              <span class="tag">MEDIA</span>
+            </div>
+            <p>Showcase screenshots, fan art, trailers, or server builds here.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-spacer dash-5" aria-hidden="true"></div>
+
+      <div class="info-section bg-slot-6">
+        <div class="section-inner">
+          <div class="panel">
+            <div class="panel-header">
+              <h2>// ROADMAP</h2>
+              <span class="tag">COMING SOON</span>
+            </div>
+            <p>Share future plans, upcoming servers, and what the team is working on next.</p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="servers" class="page">
+      <div class="server-grid">
+
+        <a class="server-btn" data-status="OFFLINE" href="">
+          <span class="status-dot"></span>
+          <div class="server-info">
+            <span class="server-name">SERVER 1</span>
+            <span class="server-desc"></span>
+          </div>
+          <span class="server-status">OFFLINE</span>
+        </a>
+
+        <a class="server-btn" data-status="OFFLINE" href="">
+          <span class="status-dot"></span>
+          <div class="server-info">
+            <span class="server-name">SERVER 2</span>
+            <span class="server-desc"></span>
+          </div>
+          <span class="server-status">OFFLINE</span>
+        </a>
+
+        <a class="server-btn" data-status="OFFLINE" href="">
+          <span class="status-dot"></span>
+          <div class="server-info">
+            <span class="server-name">SERVER 3</span>
+            <span class="server-desc"></span>
+          </div>
+          <span class="server-status">OFFLINE</span>
+        </a>
+
+      </div>
+    </section>
+
+    <section id="creators" class="page">
+      <div class="creator-list">
+
+        <article class="creator-card">
+          <div class="creator-body">
+            <div class="creator-top">
+              <h2 class="creator-name">MistyOverwork</h2>
+              <span class="tag">CREATOR / DEV</span>
+            </div>
+
+            <div class="creator-bio">
+              <p>Creator of Project VH</p>
+            </div>
+          </div>
+
+          <div class="creator-art-frame">
+            <img src="misty.jpeg" alt="Collaborator character art" class="creator-art">
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="rules" class="page">
+      <div class="panel">
+        <div class="panel-header">
+          <h2>// About</h2>
+          <span class="tag">Basic Info</span>
+        </div>
+        <ol class="rules-list">
+          <li><strong>What is VoreHub Project?</strong> A free, open-source archive dedicated to cataloging, preserving, and sharing vore content in an accessible format.</li>
+          <li><strong>Community-driven and open.</strong> Built transparently with public source code, allowing anyone to contribute, suggest features, or help keep the archive growing.</li>
+          <li><strong>No paywalls or lock-in.</strong> Everything hosted here is meant to stay free to browse, search, and archive without restrictive subscriptions or hidden fees.</li>
+          <li><strong>Easy organization.</strong> Designed around clean tagging, reliable search, and fast browsing so finding specific content doesn't turn into a chore.</li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; 2026 Server Hub</span>
+  </footer>
+
+  <script>
+    let pageSwapTimer = null;
+
+    function openPage(pageId, clickedBtn) {
+      const targetPage = document.getElementById(pageId);
+      if (!targetPage) return;
+
+      const currentPage = document.querySelector('.page.active');
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+      if (clickedBtn) clickedBtn.classList.add('active');
+
+      clearTimeout(pageSwapTimer);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      if (currentPage && currentPage !== targetPage) {
+        currentPage.classList.remove('page-enter');
+        currentPage.classList.add('page-leave');
+
+        pageSwapTimer = setTimeout(() => {
+          document.querySelectorAll('.page').forEach(p => {
+            p.classList.remove('active', 'page-leave', 'page-enter');
+          });
+          targetPage.classList.add('active', 'page-enter');
+        }, 180);
+      } else {
+        document.querySelectorAll('.page').forEach(p => p.classList.remove('page-leave'));
+        targetPage.classList.add('active', 'page-enter');
+      }
+    }
+
+    document.querySelectorAll('.server-btn').forEach(btn => {
+      const status = (btn.dataset.status || 'OFFLINE').toUpperCase();
+      btn.querySelector('.server-status').textContent = status;
+
+      if (status !== 'ONLINE') {
+        btn.addEventListener('click', e => e.preventDefault());
+      }
+    });
+  </script>
+
 </body>
-</html>
